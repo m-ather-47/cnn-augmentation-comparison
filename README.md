@@ -2,7 +2,7 @@
 
 This notebook compares training a simple CNN on:
 - 10 original CIFAR-10 images (one per class)
-- an augmented dataset generated from those 10 images
+- An Augmented Dataset generated from those 10 images
 
 ## Files
 - `cifar10-cnn-augmentation-comparison.ipynb`
